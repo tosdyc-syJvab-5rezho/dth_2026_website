@@ -16,3 +16,11 @@ But also, <strong>the company</strong> itself as it might be financially and rep
 Finally, <strong>banks and law enforcement authorities</strong> may also be involved. Banks can help identify or block suspicious transactions, while the police investigate repoted cases, as it happened in this specific case.
 
 These actors are connceted through a chain of interactions. The scammers uses Ai to create fake identity, contacts the victim with the aim to obtain money. 
+
+
+
+# Sources:
+- Daily Northern. (2026, October 30). AI can clone bosses’ voices and faces to carry out fraud. https://www.dailynorthern.com/36981/ai-can-clone-bosses-voices-and-faces-to-carry-out-fraud
+- Dansk Industri. (2026, October 29). DI-medarbejder forsøgt svindlet med Sandahls stemme. https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/10/di-medarbejder-forsogt-svindlet-med-sandahl-stemme 
+
+
