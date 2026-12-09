@@ -1,7 +1,7 @@
 # AI VOICE CLONING 
 
 ## WHAT IS THE SCAM?
-AI is increasingly being used by criminals to make online scams more convincing. One example is AI Voice Cloning, a technology that allows someone to create an artificial copy of another person's voice in just a few minutes. By using short audio recordings such as interviews, social media videos or online presentations, AI tools are able to reproduce someone's tone, pronunciation and speaking style. This means that scammers can pretend to be peolpe that their victims already know or trust.
+AI is increasingly being used by criminals to make online scams more convincing. One example is AI Voice Cloning, a technology that allows someone to create an artificial copy of another person's voice in just a few minutes. By using short audio recordings such as interviews, social media videos or online presentations, AI tools are able to reproduce someone's tone, pronunciation and speaking style. This means that scammers can pretend to be people that their victims already know or trust.
 
 
 ![Scam call](assets/images/scam%20call.jpg)
@@ -11,8 +11,8 @@ AI is increasingly being used by criminals to make online scams more convincing.
 In October 2026, in Denmark, scammers used AI to clone the voice of Lars Sandahl Sørensesn, CEO of the Confederation of Danish Industry (DI), in an attempt to defraud a DI employee in South Korea. 
 The scammers tried to use the CEO's identity and authority to make a fraudulent request connected to a supposedly confidential matter. However, the attempt was detected before any money was transferred and was reported to the police.
 
-This case shows how AI-generated voices can be used to impersonate people in position of authority. It also shows how scammers can take advantage of people's trust in managers or other important figures, making fraudulent requests appear more legitimate.
-The scammers also might create a sense of urgency, for instance by requesting an immediate bank transfer or confidential informations.
+This case shows how AI-generated voices can be used to impersonate people in position of authority. It also shows how scammers can take advantage of people's trust in managers or other important figures, making fraudulent requests appear more legitimate, and creating a sense of urgency.
+
 
 ## WHO AND WHAT IS INVOLVED?
 This type of scam involves several people, organizations and technologies that interact with each other.
