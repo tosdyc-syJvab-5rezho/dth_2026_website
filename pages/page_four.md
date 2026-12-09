@@ -26,8 +26,11 @@ These actors are connceted through a chain of interactions. The scammers uses Ai
 ![Who is involved](assets/images/WHO%20IS%20INVOLVED.png)
 
 
-# Sources:
-- Daily Northern. (2026, October 30). AI can clone bosses’ voices and faces to carry out fraud. https://www.dailynorthern.com/36981/ai-can-clone-bosses-voices-and-faces-to-carry-out-fraud
-- Dansk Industri. (2026, October 29). DI-medarbejder forsøgt svindlet med Sandahls stemme. https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/10/di-medarbejder-forsogt-svindlet-med-sandahl-stemme 
+## Sources
 
+- Daily Northern. (2026, October 30). <em>AI can clone bosses’ voices and faces to carry out fraud</em>. https://www.dailynorthern.com/36981/ai-can-clone-bosses-voices-and-faces-to-carry-out-fraud
+- Dansk Industri. (2026, October 29). <em>DI-medarbejder forsøgt svindlet med Sandahls stemme</em>. https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/10/di-medarbejder-forsogt-svindlet-med-sandahl-stemme 
 
+## Image Sources
+
+- All the images are AI generated 

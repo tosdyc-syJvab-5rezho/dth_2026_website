@@ -23,7 +23,8 @@ As a Master's student in Intercultural Studies, I think that CLARIN's VLO could 
 
 
 
-# Sources
+## Sources
+
 - CLARIN ERIC. (n.d.). <em>Virtual Language Observatory (VLO)</em>. https://www.clarin.eu/content/virtual-language-observatory-vlo
 - CLARIN ERIC. (n.d.). <em>VLO: Virtual Language Observatory</em>. GitHub.
 https://github.com/clarin-eric/VLO
@@ -31,7 +32,8 @@ https://vlo.clarin.eu/about
 - CLARIN ERIC. (n.d.). <em>About the Virtual Language Observatory</em>. https://dev.clarin.nl/node/1954.html
 - European Commission. (n.d.). <em>Web-based language data and processing tools</em>. CORDIS. https://cordis.europa.eu/article/id/89627-webbased-language-data-and-processing-tools
 
-# Image Sources
+## Image Sources
+
 - SSHOC (Social Sciences and Humanities Open Cloud). CLARIN. https://sshoc.eu/data-catalogues/clarin
 - CLARIN ERIC. (n.d.). <em>Logo-landscape.png</em>. CLARIN.https://www.clarin.eu/media/9367
 
