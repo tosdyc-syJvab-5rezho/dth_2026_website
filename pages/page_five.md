@@ -4,16 +4,15 @@
 
 AI changes the way scams are carried out because it makes it easier for criminals to impersonate other peolpe and create more convincing situations.
 In traditional scams, criminals had to pretend to be someone else themselves, foe example during a phone call. This could be difficult because they had to make their voice sound believable. 
-
+With AI voice cloning, however, they can create an artificial copy of someone else's voice using existing audio recordings. This means that they no longer need to imitate the person themselves. 
+Ai tools can also reduce the time and effort needed to prepare a conving scam.
 
 ![AI voice cloning](./assets/images/GRAFICO.jpeg)
 
 
-With AI voice cloning, however, they can create an artificial copy of someone else's voice using existing audio recordings. This means that they no longer need to imitate the person themselves. 
-Ai tools can also reduce the time and effort needed to prepare a conving scam.
-
 Another important change is that these tools are becoming more accessible. Criminals do not necessarily need advanced technical knowledge or expensive equipment to create a fake voice. This makes voice cloning easier to use and potentially available to a wider range of people.
 AI can also make scams more personal and targeted. Criminals can collect information from social media, company websites and other online sources to learn about a person's professional role, relationships or daily activities. They can then use these details to make a call or message seem more realistic. Furthermore, AI tools can help overcome language barriers, allowing scammers to communicate with people in different countries (FBI, 2024).
+
 As a result, it can become harder for people to recognise fraudulent calls. Hearing a familiar voice or receiving a request that includes personal or professional details may make someone more likely to trust the caller. This is especially risky when the request comes from someone who appears to have authority.
 
 Overall, AI does not necessarily create a completely new type of crime. Instead, it makes existing forms of social engineering more sophisticated. These scams still rely on manipulating people's trust and emotions, but AI gives criminals new ways to make this manipulation easier and more convincing.
