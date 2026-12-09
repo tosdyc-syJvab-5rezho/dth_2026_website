@@ -1,23 +1,29 @@
-## WHAT DOES AI CHANGED?
+## WHAT DOES AI CHANGE?
 
 AI changes the way scams are carried out because it makes it easier for criminals to impersonate other peolpe and create more convincing situations.
-In traditional scams, criminals had to pretend to be someone else themselves, more likely on a phone call, which might be difficult to make it believable. 
+In traditional scams, criminals had to pretend to be someone else themselves, foe example during a phone call. This could be difficult because they had to make their voice sound believable. 
 
-With AI voice cloning, however, they can create a copy of a voice using existing audio recordings or from a short audio sample, without having to imitate themselves. 
+![AI voice cloning](../assets/images/AI%20voice%20cloning.jpeg)
 
-This technology also has become more accessible. Voice cloning tools are now relatively easy and inexpensive to use, meaning there is no necessary need of advanced technical knowledge or expensive equipment to create a fake voice. This makes the technology available to a wider range of peolpe who may want to use it for fraudulent purposes.
 
-AI can also make scams more personal and targeted by collecting informations from social media, company websites and any other online sources to learn about a person's professional role, relationships and daily activities. Criminals can combine these informations with a cloned voice to make a call seem more realistic. Furthermore, AI tools can help overcome language barriers and reach people in different countries.
-As a result, it can become harder for people to recognise fraudulent calls. Hearing a familiar voice may make someone feel that they can trust the caller, especially when the person appears to know personal or professional details. The Danish case involving Lars Sandahl Sørensen shows this risk.
+With AI voice cloning, however, they can create an artificial copy of someone else's voice using existing audio recordings. This means that they no longer need to imitate the person themselves. 
+Ai tools can also reduce the time and effort needed to prepare a conving scam.
 
-In conclusion, AI does not necessarily create a completely new type of crime. Instead, it makes existing forms of social engineering more sophisticated. These scams still rely on manipulating people's trust, emotions and willingness to follow instructions. The main difference is that AI gives criminals new tools to make this manipulation easier, more convincing and potentially more effective.
+Another important change is that these tools are becoming more accessible. Criminals do not necessarily need advanced technical knowledge or expensive equipment to create a fake voice. This makes voice cloning easier to use and potentially available to a wider range of people.
+AI can also make scams more personal and targeted. Criminals can collect information from social media, company websites and other online sources to learn about a person's professional role, relationships or daily activities. They can then use these details to make a call or message seem more realistic. Furthermore, AI tools can help overcome language barriers, allowing scammers to communicate with people in different countries (FBI, 2024).
+As a result, it can become harder for people to recognise fraudulent calls. Hearing a familiar voice or receiving a request that includes personal or professional details may make someone more likely to trust the caller. This is especially risky when the request comes from someone who appears to have authority.
+
+Overall, AI does not necessarily create a completely new type of crime. Instead, it makes existing forms of social engineering more sophisticated. These scams still rely on manipulating people's trust and emotions, but AI gives criminals new ways to make this manipulation easier and more convincing.
+
 
 ![AI voice cloning](assets/images/Ai.jpeg)
 
 
 
 ## HOW CAN IT BE PREVENTED?
-One possible solution is to require employees to verify important financial requests through a second communication channel, such as an official company email, instead of relying only on a phone call. This would make it harder for scammers to use AI-generated voices to impersonate managers and authorise fraudulent payments.
+
+One possible solution is to require employees to verify important financial requests through a second communication channel. For example, if an employee receives a phone call asking for a bank transfer, they should contact the manager again using an official company number from the company directory, rather than relying only on the original call. This would make it harder for scammers to use AI-generated voices to impersonate managers and authorise fraudulent payments. Similar verification practices are also recommended by Dansk Industri (2026).
+
 However, if we do this, then the payment process could become slower and more complicated. Employees would need extra time to verify requests, which could delay urgent transactions, especially in smaller companies with limited resources.
 Therefore, companies should find a balance between security and efficiency by introducing clear verification procedures for unusual or high-value payments.
 
