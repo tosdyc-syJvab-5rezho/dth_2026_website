@@ -16,7 +16,7 @@ The scammers also might create a sense of urgency, for instance by requesting an
 
 ## WHO AND WHAT IS INVOLVED?
 This type of scam involves several people, organizations and technologies that interact with each other.
-- <strong>The scammer</strong>: the person who organize the fraud. ThEY collect information about the target and use AI tools to imitate someone else's voice.
+- <strong>The scammer</strong>: the person who organize the fraud. They collect information about the target and use AI tools to imitate someone else's voice.
 - <strong>Ai voice cloning</strong>: the technology that makes the impersonation possible. It analyses characteristics of an existing voice and uses them to generate artificial speech that sounds similar to the orginal speaker.
 - <strong>The impersonated person</strong>: the individual whose identity and voice are copied. In the Danish case, this was Lars Sandahl Sørensen.
 - <strong>The victim</strong>: the person receiving the fraudulent call or request. It could be an employee who believes they are following instructions from a CEO or manager.
