@@ -16,7 +16,7 @@ As a result, it can become harder for people to recognise fraudulent calls. Hear
 Overall, AI does not necessarily create a completely new type of crime. Instead, it makes existing forms of social engineering more sophisticated. These scams still rely on manipulating people's trust and emotions, but AI gives criminals new ways to make this manipulation easier and more convincing.
 
 
-![AI voice cloning](assets/images/Ai.jpeg)
+![How AI voice cloning works](../assets/images/Ai%20voice%20cloning.png)
 
 
 
