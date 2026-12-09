@@ -9,9 +9,6 @@ In traditional scams, criminals had to pretend to be someone else themselves, fo
 ![AI voice cloning](./assets/images/GRAFICO.jpeg)
 
 
-
-
-
 With AI voice cloning, however, they can create an artificial copy of someone else's voice using existing audio recordings. This means that they no longer need to imitate the person themselves. 
 Ai tools can also reduce the time and effort needed to prepare a conving scam.
 
@@ -22,16 +19,15 @@ As a result, it can become harder for people to recognise fraudulent calls. Hear
 Overall, AI does not necessarily create a completely new type of crime. Instead, it makes existing forms of social engineering more sophisticated. These scams still rely on manipulating people's trust and emotions, but AI gives criminals new ways to make this manipulation easier and more convincing.
 
 
-![How AI voice cloning works](../assets/images/Ai%20voice%20cloning.png)
-
-
-
-## HOW CAN IT BE PREVENTED?
-
+## HOW COULD IT BE PREVENTED?
 One possible solution is to require employees to verify important financial requests through a second communication channel. For example, if an employee receives a phone call asking for a bank transfer, they should contact the manager again using an official company number from the company directory, rather than relying only on the original call. This would make it harder for scammers to use AI-generated voices to impersonate managers and authorise fraudulent payments. Similar verification practices are also recommended by Dansk Industri (2026).
 
-However, if we do this, then the payment process could become slower and more complicated. Employees would need extra time to verify requests, which could delay urgent transactions, especially in smaller companies with limited resources.
-Therefore, companies should find a balance between security and efficiency by introducing clear verification procedures for unusual or high-value payments.
+However, if we do this, then the payment process could become slower and more complicated. Employees would need extra time to verify requests, which could delay urgent transactions, especially in smaller companies with limited resources. Therefore, companies should find a balance between security and efficiency by introducing clear verification procedures for unusual or high-value payments.
+
+![How to prevent AI voice cloning scams](./assets/images/PASSWORD1.png)
+
+
+
 
 ## Sources
 
