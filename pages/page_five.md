@@ -1,9 +1,15 @@
+# AI VOICE CLONING
+
 ## WHAT DOES AI CHANGE?
 
 AI changes the way scams are carried out because it makes it easier for criminals to impersonate other peolpe and create more convincing situations.
 In traditional scams, criminals had to pretend to be someone else themselves, foe example during a phone call. This could be difficult because they had to make their voice sound believable. 
 
-![How AI voice cloning changes phone scams](../assets/images/ai-voice-cloning.png)
+
+![AI voice cloning](./assets/images/GRAFICO.jpeg)
+
+
+
 
 
 With AI voice cloning, however, they can create an artificial copy of someone else's voice using existing audio recordings. This means that they no longer need to imitate the person themselves. 
