@@ -4,7 +4,8 @@
 AI is increasingly being used by criminals to make online scams more convincing. One example is AI Voice Cloning, a technology that allows someone to create an artificial copy of another person's voice in just a few minutes. By using short audio recordings such as interviews, social media videos or online presentations, AI tools are able to reproduce someone's tone, pronunciation and speaking style. This means that scammers can pretend to be peolpe that their victims already know or trust.
 
 
-![Real example](assets/images/Real.jpeg)
+![Scam call](assets/images/scam%20call.jpg)
+
 
 
 
