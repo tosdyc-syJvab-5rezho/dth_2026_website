@@ -28,7 +28,7 @@ However, if we do this, then the payment process could become slower and more co
 
 
 
-## References:
+## References
 
 - Billie, N. (2025, May 7). <em>Startup protects thousands of Danes from digital fraud</em>. Technical University of Denmark. https://www.dtu.dk/english/news/all-news/startup-protects-thousands-of-danes-from-digital-fraud?id=9e2b82c8-91f6-407b-b490-3deb0a9b8e04
 - Dansk Industri. (2026, October 29). <em>DI-medarbejder forsøgt svindlet med Sandahls stemme</em>. DI Business. https://www.danskindustri.dk/di-business/arkiv/nyheder/2026/10/di-medarbejder-forsogt-svindlet-med-sandahl-stemme/

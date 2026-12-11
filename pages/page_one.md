@@ -23,7 +23,7 @@ OSS is widley used in everyday technology, for instance many smartphones, smart 
 
 
 
-## References:
+## References
 
 - <em>What is an open source?</em>. OpenSource.com https://opensource.com/resources/what-open-source
 - Wiepjes, B., & Brisk, G. (2024, 11 June). <em>The benefits of using open-source software</em>. Baserow. https://baserow.io/blog/the-benefits-of-open-source-software

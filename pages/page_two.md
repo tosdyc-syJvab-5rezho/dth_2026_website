@@ -13,7 +13,7 @@ Finally, many open source projects rely heavily on unpaid volunteers for their d
 
 
 
-## References:
+## References
 
 - NI Business Info. (n.d.). <em>Disadvantages of open source software</em>. https://www.nibusinessinfo.co.uk/content/disadvantages-open-source-software
 - Nagler, M. (2005, January 31). <em>Case study – Linux server for the City of Salzburg</em>. Interoperable Europe Portal, European Commission. https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/document/case-study-linux-server-city-salzburg
